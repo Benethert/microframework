@@ -27,3 +27,6 @@ $config->set('dbname', 'railway');
 $config->set('dbuser', 'root');
 $config->set('dbpass', 'obWCrrEViCfJNWirMDhVuhTZDCtYAiAq');
 
+?>
+
+
