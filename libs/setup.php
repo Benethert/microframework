@@ -11,10 +11,19 @@ $config->set('controllersFolder', 'controllers/');
 $config->set('modelsFolder', 'models/');
 $config->set('viewsFolder', 'views/');
 
-/* // Parámetros de conexión a la BD
-$config->set('dbhost', 'localhost');
-$config->set('dbname', 'bditems');
-$config->set('dbuser', 'root');
-$config->set('dbpass', ''); */
+// Parámetros de conexión a la BD
+// $config->set('dbhost', 'localhost');
+// $config->set('dbname', 'bditems');
+// $config->set('dbuser', 'root');
+// $config->set('dbpass', '');
 
 $config ->set('url_apirest','http://localhost/DWES/mvc_apirest/apirestitems/');
+
+// mysql://root:obWCrrEViCfJNWirMDhVuhTZDCtYAiAq@ballast.proxy.rlwy.net:25371/railway
+
+// Parámetros de conexión a la BD
+$config->set('dbhost', 'ballast.proxy.rlwy.net:25371');
+$config->set('dbname', 'railway');
+$config->set('dbuser', 'root');
+$config->set('dbpass', 'obWCrrEViCfJNWirMDhVuhTZDCtYAiAq');
+
